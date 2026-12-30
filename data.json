@@ -1,0 +1,7 @@
+{
+ "realita": {
+  "2026-12-28": {"den": "2026-12-28", "aktivity": [{"typ": "sila", "nazov": "Prsia + triceps", "sek": 3649, "kcal": 207}], "zapisane": "2026-12-30T14:42:00Z"},
+  "2026-12-29": {"den": "2026-12-29", "aktivity": [{"typ": "beh", "nazov": "Beh", "km": 7.01, "sek": 2328, "tep": 133, "tepMax": 145, "kadencia": 166, "kcal": 440}], "poznamka": "O kilometer viac, než bolo v pláne. Priemerný tep bol v poriadku, prvé dva kilometre (5:27 a 5:26) boli na ľahký beh prirýchle.", "zapisane": "2026-12-30T14:42:00Z"}
+ },
+ "stav": {"cas": "2026-12-30T14:42:00Z", "chyba": false}
+}
